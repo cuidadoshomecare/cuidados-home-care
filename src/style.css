@@ -49,3 +49,8 @@
  .professional-panel{padding:25px 20px}
  .file-upload-control{align-items:flex-start;flex-direction:column}
 }
+
+.resume-alternatives{display:grid;gap:11px;margin-top:28px;padding:20px;background:#f3f6f0;border:1px solid #e5ece2}
+.resume-alternatives a{display:flex;align-items:center;gap:10px;color:#315b49;font-size:12px;font-weight:700}
+.resume-alternatives a svg{width:17px;height:17px;color:#829d80}
+.resume-alternatives small{font-size:10px;line-height:1.7;color:#87948a}
