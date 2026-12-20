@@ -1,5 +1,25 @@
 import { ArrowLeft } from 'lucide-react'
 import './style.css'
+
 export default function Privacy() {
- return <main className="privacy-page"><a href="/"><ArrowLeft size={16}/> Voltar ao início</a><div className="section-kicker">TRANSPARÊNCIA <span>✳</span></div><h1>Política de <em>Privacidade</em></h1><p>Esta página apresenta informações gerais sobre o tratamento de dados no site Cuidados Home Care. Antes da publicação, o responsável pelo site deve revisar e completar este documento com seus dados oficiais e práticas efetivas.</p><h2>Quais dados podem ser solicitados</h2><p>O formulário de contato solicita nome, telefone, cidade/bairro e informações que a pessoa decida incluir na mensagem. Evite enviar dados clínicos, documentos, senhas ou informações sensíveis pelo formulário.</p><h2>Finalidade do uso</h2><p>Os dados informados destinam-se exclusivamente ao retorno sobre a solicitação de contato e à avaliação inicial da possibilidade de atendimento.</p><h2>Compartilhamento e armazenamento</h2><p>O responsável pelo site deve informar aqui quais plataformas recebem os dados, onde são armazenados, por quanto tempo e em quais situações podem ser compartilhados. Não publique esta política sem validar esses pontos.</p><h2>Seus direitos</h2><p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), o titular pode solicitar informações sobre o tratamento, correção, anonimização, bloqueio ou eliminação de dados, quando aplicável.</p><h2>Contato do controlador</h2><p>Responsável pelo tratamento: <strong>[inserir razão social/nome oficial]</strong><br/>Canal para solicitações de privacidade: <strong>[inserir e-mail ou canal oficial]</strong></p><p><strong>Última atualização:</strong> [inserir data após revisão jurídica e operacional].</p><p className="privacy-warning">Documento-base: os campos entre colchetes precisam ser preenchidos e o conteúdo deve ser validado conforme as práticas reais da empresa antes de disponibilizar o site ao público.</p></main>
+  return <main className="privacy-page">
+    <a href="/"><ArrowLeft size={16}/> Voltar ao início</a>
+    <div className="section-kicker">TRANSPARÊNCIA <span>✳</span></div>
+    <h1>Política de <em>Privacidade</em></h1>
+    <p>A Cuidados Home Care respeita a privacidade de quem visita este site, solicita informações sobre atendimento ou apresenta seu currículo. Esta política explica, de forma resumida, quais dados podem ser recebidos e para quais finalidades.</p>
+    <h2>Dados enviados pelos formulários</h2>
+    <p>Nos formulários de contato e de cadastro profissional, podemos receber nome, telefone, e-mail, cidade ou região, informações sobre a necessidade de atendimento, formação, experiência e, no cadastro profissional, o currículo anexado. Envie somente informações necessárias para a finalidade do formulário e evite incluir dados de saúde ou documentos pessoais que não tenham sido solicitados.</p>
+    <h2>Como utilizamos as informações</h2>
+    <p>Os dados de contato são utilizados para responder solicitações e avaliar a possibilidade de atendimento. Os dados e currículos enviados por profissionais são utilizados para conhecer o perfil, considerar oportunidades e realizar contato relacionado a possíveis parcerias ou processos de seleção.</p>
+    <h2>Serviços de terceiros</h2>
+    <p>Os formulários deste site são processados pela plataforma de hospedagem Netlify. O site também utiliza Google Analytics para compreender, de forma estatística, como as páginas são utilizadas. Ao escolher conversar pelo WhatsApp ou acessar serviços externos, o visitante passa a utilizar plataformas sujeitas às respectivas políticas de privacidade.</p>
+    <h2>Compartilhamento e conservação</h2>
+    <p>As informações não são publicadas no site. O acesso deve ficar restrito às pessoas responsáveis pelo atendimento e pela análise de candidaturas, além dos prestadores de serviço necessários à operação dos formulários e do site. Os dados devem ser mantidos somente pelo período necessário às finalidades informadas e às obrigações aplicáveis, com descarte adequado quando deixarem de ser necessários.</p>
+    <h2>Seus direitos</h2>
+    <p>Nos termos da Lei Geral de Proteção de Dados (Lei nº 13.709/2018), você pode solicitar confirmação do tratamento, acesso, correção ou eliminação de dados, quando aplicável, além de exercer os demais direitos previstos na legislação.</p>
+    <h2>Contato sobre privacidade</h2>
+    <p>Para dúvidas ou solicitações relacionadas aos dados enviados pelo site, escreva para <a href="mailto:cuidadoshomecareoficial@gmail.com">cuidadoshomecareoficial@gmail.com</a>.</p>
+    <p><strong>Última atualização:</strong> 20 de dezembro de 2026.</p>
+    <p className="privacy-warning">Esta política descreve as finalidades e os serviços identificados na implementação do site. A empresa deve manter estas informações atualizadas de acordo com seus procedimentos internos, prazos de retenção e configurações efetivas das plataformas utilizadas.</p>
+  </main>
 }
